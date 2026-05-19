@@ -1,0 +1,9 @@
+La relación entre el uso responsable de la información en internet, 
+la participación ciudadana y la organización del trabajo técnico está 
+en la forma en que las personas colaboran y actúan de manera consciente. 
+Cuando se comparte información verdadera y se verifica antes de publicarla,
+se contribuye a una mejor comunicación y se evita la desinformación. 
+Además, la participación ciudadana permite que las personas expresen 
+sus opiniones y aporten ideas para mejorar diferentes situaciones. 
+Por otro lado, herramientas como Git ayudan a organizar el trabajo en grupo, 
+permitiendo que varias personas trabajen en un mismo proyecto de manera ordenada.
